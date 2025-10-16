@@ -80,6 +80,7 @@ Make the overlay comfortable:
 1. In **Settings**, enable "Show Viewport" (and if preferred "Dim Game")
 2. In **Observing**, bind **0–9** to players and enable GSI server + HUD/Radar for live switching.
 3. Enable **Show Cameras** to show the Observing Cameras window and add profiles with campaths, trigger cinematics by clicking on added cameras, drag to reorder.
+> _**Important:** Copy the **gamestate_integration_drweissbrot_hud_paper.cfg** located in the **resources** folder into CS2's **cfg** folder for HUD/Radar to work_
 
 ---
 
