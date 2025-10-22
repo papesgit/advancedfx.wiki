@@ -51,7 +51,7 @@ Everything you need to capture:
 - Curated FFmpeg profiles (ProRes, x264/x265, sequences) and depth presets for easy export.
 
 ### Misc
-Handy extras you often need during polish:
+Handy extras:
 - Open DOF Control and Attachment Control windows.
 - Event Browser for demo parsing/browsing.
 - Render tweaks: Near-Z (reduce near clipping) and No-Vis (disable out-of-bounds culling).
@@ -66,6 +66,7 @@ For spectating and broadcast-style workflows:
 Make the overlay comfortable:
 - UI scale presets and font choice; demo Open dialog.
 - **Viewport** — open/close the viewport window, dim game.
+- **workspace mode** — enable external window mode (experimental).
 
 ---
 
