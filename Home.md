@@ -22,6 +22,15 @@ It’s lightweight, keyboard/mouse friendly, and designed to sit on top of CS wh
 | **R** | Adjust Roll |
 | **Scroll** | Adjust camera speed |
 
+## Smooth-Camera mode
+| Key | Action |
+|-----|--------|
+| **Q** | Lock on player|
+| **Shift+Scroll** | Adjust camera speed |
+| **Scroll** | Adjust FOV |
+| **Ctrl** | Camera down |
+| **Space** | Camera up |
+
 ---
 
 ## What this fork adds (at a glance)
