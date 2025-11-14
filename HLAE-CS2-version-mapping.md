@@ -1,4 +1,4 @@
-| HlaeTag | HlaePublishedAtUtc | NotesHasAdjust | Cs2PrevDateUtc | Cs2PrevManifestId | HlaeUrl |
+| HlaeTag | HlaePublishedAtUtc | Critical | Cs2PrevDateUtc | Cs2PrevManifestId | HlaeUrl |
 |---|---|---|---|---|---|
 | v2.147.0 | 2023-07-24 16:07:21 UTC | False | 2023-07-21 21:58:11 UTC | 2121556746213786996 | [Link](https://github.com/advancedfx/advancedfx/releases/tag/v2.147.0) |
 | v2.148.0 | 2023-08-26 19:28:19 UTC | False | 2023-08-18 22:13:48 UTC | 7091146024665121843 | [Link](https://github.com/advancedfx/advancedfx/releases/tag/v2.148.0) |
